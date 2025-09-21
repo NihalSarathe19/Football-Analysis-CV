@@ -1,0 +1,26 @@
+{
+    "video_settings": {
+        "input_video_url": "https://www.youtube.com/watch?v=k9gRgg_tW24",
+        "output_video_name": "toe_taps_analysis.mp4",
+        "download_quality": "720p"
+    },
+    "detection_parameters": {
+        "ball_detection_confidence": 0.3,
+        "pose_detection_confidence": 0.7,
+        "pose_tracking_confidence": 0.5,
+        "touch_threshold_pixels": 50,
+        "min_frames_between_touches": 5
+    },
+    "analysis_settings": {
+        "velocity_calculation_window": 30,
+        "pixel_to_meter_ratio": 0.02,
+        "optical_flow_window_size": 15,
+        "max_tracking_corners": 100
+    },
+    "output_settings": {
+        "save_annotated_video": true,
+        "save_analysis_csv": true,
+        "generate_report_plots": true,
+        "report_dpi": 300
+    }
+}
